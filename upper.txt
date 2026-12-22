@@ -1,0 +1,20 @@
+# Each line is a Python program followed by its arguments, relative to code/.
+# Computations for the uniform large-parameter estimates. Run with assertions enabled.
+big_d/check_trial20.py
+big_d/check_trial_jets.py
+big_d/check_angular_paths_30000.py
+big_d/check_grades_30000.py
+big_d/check_centered_cauchy_unitary.py
+big_d/check_inertia_low_mass.py
+big_d/check_current_selection.py
+big_d/check_current_grades.py
+big_d/check_single_current.py
+big_d/check_taper_transfer.py
+big_d/check_retained_inputs.py
+big_d/check_retained_weights.py
+big_d/check_retained_scan.py
+big_d/check_retained_tail.py
+big_d/check_pressure_algebra.py
+big_d/check_moving_pressure.py
+big_d/check_short_fit20.py
+big_d/check_hilbert_fit.py

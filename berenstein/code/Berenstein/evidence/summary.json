@@ -1,0 +1,47 @@
+{
+  "lower": {
+    "first": 900,
+    "last": 999,
+    "count": 100,
+    "methods": {
+      "first band": 83,
+      "inertia": 11,
+      "second band": 5,
+      "product": 1
+    },
+    "minimum_gap_over_tau": {
+      "n": 964,
+      "bound": 2.5090810592271593e-09
+    }
+  },
+  "finite": {
+    "count": 59000,
+    "first": 1000,
+    "last": 59999,
+    "methods": {
+      "first band": 54308,
+      "inertia": 1864,
+      "second band": 2691,
+      "reversed": 39,
+      "product": 98
+    },
+    "largest_degree": 102,
+    "minimum_gap_over_tau": {
+      "n": 25241,
+      "bound": 3.5007928091263068e-12
+    },
+    "minimum_reciprocal_column_over_tau": {
+      "n": 42645,
+      "bound": 2.0557841319280636e-13
+    }
+  },
+  "uniform": {
+    "first": 60000,
+    "direct_root_indices": 301026,
+    "directed_bins": 1924,
+    "orders": [
+      44,
+      76
+    ]
+  }
+}

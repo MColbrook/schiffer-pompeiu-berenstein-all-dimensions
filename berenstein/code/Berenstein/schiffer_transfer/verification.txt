@@ -1,0 +1,41 @@
+Berenstein verification in dimensions 2 through 899
+The uniform inequalities and the planar example passed.
+All 897 remaining rows match their prescribed inputs.
+The figures below are rounded. The interval tests use the unrounded bounds.
+
+Surface estimates (146 dimensions)
+Quantity                             Maximum     n
+L                               0.7220825045   133
+W                             0.005285987363   133
+Z                             0.002242018914   110
+Scalar error                    0.3438102079   110
+Height                       0.0002474426162    91
+Size                         0.0002531694579   135
+
+Primary harmonic (31 dimensions)
+Quantity                             Maximum     n
+Scalar error                 0.0001497553969   179
+Ordinary spectral radius        0.9867924548   169
+Auxiliary spectral radius        0.902938302   167
+W                             0.008859984752   177
+Z                             2.75701416e-07   158
+Inverse                          399.4037305   167
+Size                         0.0002912468997   164
+Height                       0.0001970813172   164
+Curvature ratio                 0.3460771878   179
+Ordinary window                   1790397201   159
+Exceptional window             5.0417598e+10   167
+Diagonal correction              13.11134807   167
+Exceptional rows                           7   150
+Dimensions with exceptional rows
+149, 150, 151, 161, 167, 168, 169, 173, 174, 177
+
+Balanced polynomials (720 dimensions)
+Quantity                             Maximum     n
+Scaled error                   0.01009539333   241
+Combined data error          2.617128535e-30   241
+Inverse                          790262348.8   681
+Omitted columns                 0.4454978758   195
+Inverse residual               0.02076597836   681
+Height ratio                    0.8284801379   213
+Absolute detuning                 1.81102311   892

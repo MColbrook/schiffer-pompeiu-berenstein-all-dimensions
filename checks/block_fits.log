@@ -1,0 +1,38 @@
+python big_d/check_block_certificates.py --workers 8
+SHA256 0b2203727832a221f7d0de300bb3b49f84e50ea2cadf8f0da702f692629dccb3
+25 certificates passed.
+50 certificates passed.
+75 certificates passed.
+100 certificates passed.
+125 certificates passed.
+150 certificates passed.
+175 certificates passed.
+200 certificates passed.
+225 certificates passed.
+250 certificates passed.
+275 certificates passed.
+300 certificates passed.
+325 certificates passed.
+350 certificates passed.
+375 certificates passed.
+400 certificates passed.
+425 certificates passed.
+450 certificates passed.
+475 certificates passed.
+500 certificates passed.
+525 certificates passed.
+550 certificates passed.
+575 certificates passed.
+600 certificates passed.
+625 certificates passed.
+650 certificates passed.
+675 certificates passed.
+700 certificates passed.
+725 certificates passed.
+750 certificates passed.
+775 certificates passed.
+800 certificates passed.
+Verified 800 records and program digests.
+Largest reported common-test ratio (0.5789776828927422, 213)
+800 Arb fits and common tests passed.
+Exit code 0

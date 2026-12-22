@@ -1,0 +1,21 @@
+python big_d/check_balanced_runtime.py
+SHA256 6c8d0679becfdec15323c08a037bc65dc1bc93d2bf9ad649fa5191d90cb90e55
+3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0] x86_64 0.61.2 0.44.0 2.2.6
+Preflight [[ 2.00000000e+00 -2.71731690e-01  2.05842944e-29  3.48094561e+00
+   1.29720141e+01  1.79020760e-08  1.08693763e-09]
+ [ 2.00000000e+00 -6.66799720e-01  1.41541029e-30  1.19256442e+00
+   1.03328350e+01  6.20019203e-08  2.66189909e-09]]
+miller (float64, float64, float64, Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Literal[bool](False)) checked
+miller (float64, float64, float64, Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Literal[bool](True)) checked
+radial (int64, Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True)) checked
+height (float64, float64, float64, Array(float64, 2, 'C', False, aligned=True)) checked
+edges (int64, int64, float64) checked
+matrix (int64, int64, float64, Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), int64, int64) checked
+inertia (Array(float64, 2, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True), float64) checked
+certify (int64, Array(float64, 2, 'C', False, aligned=True)) checked
+batch (int64, int64, Array(float64, 2, 'C', False, aligned=True)) checked
+scaled_band (Array(float64, 2, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True)) checked
+factor (Array(float64, 2, 'C', False, aligned=True),) checked
+product (Array(float64, 2, 'C', False, aligned=True), Array(float64, 2, 'C', False, aligned=True), int64) checked
+Rounding probes and compiled signatures passed.
+Exit code 0

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+title: "Verification programs for Strictly convex counterexamples to the Schiffer and Berenstein conjectures in every dimension"
+message: "If you use these programs or the accompanying data, please cite the paper below."
+authors:
+  - family-names: Colbrook
+    given-names: Matthew J.
+  - family-names: Stepaniants
+    given-names: George
+repository-code: "https://github.com/MColbrook/schiffer-pompeiu-berenstein-all-dimensions"
+license: MIT
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Colbrook
+      given-names: Matthew J.
+    - family-names: Stepaniants
+      given-names: George
+  title: "Strictly convex counterexamples to the Schiffer and Berenstein conjectures in every dimension"
+  year: 2026
+  notes: Manuscript

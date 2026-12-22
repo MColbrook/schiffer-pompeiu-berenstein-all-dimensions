@@ -1,0 +1,508 @@
+python big_d/check_grades_30000.py 0 10
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 0 10 20 {(0, 56): ([4.4135806248607148985627328 +/- 2.78e-26], 9, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 10 20
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 10 20 20 {(0, 56): ([4.5378855577419040150790263 +/- 3.74e-26], 19, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 20 30
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 20 30 20 {(0, 56): ([4.7272149166199567849529508 +/- 3.94e-26], 29, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 30 40
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 30 40 20 {(0, 56): ([5.0028872548652149421982287 +/- 7.01e-27], 39, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 40 50
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 40 50 20 {(0, 56): ([5.3632234381537608100344253 +/- 1.05e-27], 49, 1), (43, 86): ([5.3632234381537608100344253 +/- 1.05e-27], 49, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 50 60
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 56 14 {(0, 56): ([5.6822146383681859134006880 +/- 2.71e-26], 56, 1), (43, 86): ([5.6822146383681859134006880 +/- 2.71e-26], 56, 1)}
+End 50 60 20 {(0, 56): ([5.6822146383681859134006880 +/- 2.71e-26], 56, 1), (43, 86): ([5.8390593225155823373808094 +/- 4.97e-26], 59, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 60 70
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 60 70 20 {(43, 86): ([6.4728533997132643220840622 +/- 1.87e-26], 69, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 70 80
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 70 80 20 {(43, 86): ([7.3582938214100996921336275 +/- 3.30e-26], 79, 1), (73, 126): ([7.3582938214100996921336275 +/- 3.30e-26], 79, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 80 90
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 80 90 20 {(43, 86): ([8.1926999141984022137555443 +/- 2.12e-26], 86, 1), (73, 126): ([8.6213747541168252280021088 +/- 4.30e-26], 89, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 90 100
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 90 100 20 {(73, 126): ([10.495134499035434555539216 +/- 8.37e-26], 99, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 100 110
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 100 110 20 {(73, 126): ([13.398188654060026012264535 +/- 1.71e-25], 109, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 110 120
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 110 120 20 {(73, 126): ([17.027715168483918546836926 +/- 1.35e-25], 117, 1), (113, 154): ([17.027715168483918546836926 +/- 1.35e-25], 117, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 120 130
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 126 14 {(73, 126): ([14.039668135560666472968039 +/- 3.17e-25], 124, -1), (113, 154): ([14.039668135560666472968039 +/- 3.17e-25], 124, -1)}
+End 120 130 20 {(73, 126): ([14.039668135560666472968039 +/- 3.17e-25], 124, -1), (113, 154): ([14.039668135560666472968039 +/- 3.17e-25], 124, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 130 140
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 130 140 20 {(113, 154): ([15.575546189307863280158247 +/- 3.75e-25], 134, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 140 150
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 140 150 20 {(113, 154): ([21.765499380292659336094818 +/- 2.50e-25], 149, -1), (141, 179): ([21.765499380292659336094818 +/- 2.50e-25], 149, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 150 160
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 150 160 20 {(113, 154): ([21.155280745825190443237797 +/- 1.25e-25], 154, -1), (141, 179): ([21.155280745825190443237797 +/- 1.25e-25], 154, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 160 170
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 160 170 20 {(141, 179): ([22.451643678547275408986392 +/- 3.45e-25], 168, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 170 180
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 179 20 {(141, 179): ([25.725562423087048330062281 +/- 2.80e-25], 173, -1)}
+End 170 180 20 {(141, 179): ([25.725562423087048330062281 +/- 2.80e-25], 173, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 180 190
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 180 190 0 {}
+Exit code 0
+python big_d/check_grades_30000.py 190 200
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 190 200 0 {}
+Exit code 0
+python big_d/check_grades_30000.py 200 210
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 200 210 0 {}
+Exit code 0
+python big_d/check_grades_30000.py 210 220
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 210 220 0 {}
+Exit code 0
+python big_d/check_grades_30000.py 220 230
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 220 230 4 {(228, 266): ([26.117608922551963078851704 +/- 3.57e-25], 229, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 230 240
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 230 240 20 {(228, 266): ([35.645835636052553138071908 +/- 1.52e-25], 233, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 240 250
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 240 250 20 {(228, 266): ([16.755538352480346579556501 +/- 1.98e-25], 249, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 250 260
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 250 260 20 {(228, 266): ([15.091206167991822990627301 +/- 1.24e-25], 250, 1), (253, 306): ([11.453128041780274273767233 +/- 3.88e-25], 253, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 260 270
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 266 14 {(228, 266): ([7.1509865947202420074124977 +/- 2.75e-26], 260, 1), (253, 306): ([7.1509865947202420074124977 +/- 2.75e-26], 260, 1)}
+End 260 270 20 {(228, 266): ([7.1509865947202420074124977 +/- 2.75e-26], 260, 1), (253, 306): ([7.1509865947202420074124977 +/- 2.75e-26], 260, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 270 280
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 270 280 20 {(253, 306): ([4.7934943567246945508392986 +/- 3.33e-26], 270, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 280 290
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 280 290 20 {(253, 306): ([3.8360279449883427224661379 +/- 4.39e-26], 280, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 290 300
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 290 300 20 {(253, 306): ([3.3757171563418576218290634 +/- 1.37e-26], 290, 1), (293, 999): ([3.2854160341191205812378937 +/- 2.39e-26], 293, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 300 310
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 306 14 {(253, 306): ([3.1265023672474298417429492 +/- 2.07e-27], 300, 1), (293, 999): ([3.1265023672474298417429492 +/- 2.07e-27], 300, 1)}
+End 300 310 20 {(253, 306): ([3.1265023672474298417429492 +/- 2.07e-27], 300, 1), (293, 999): ([3.1265023672474298417429492 +/- 2.07e-27], 300, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 310 320
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 310 320 20 {(293, 999): ([2.9832215496851204362730111 +/- 4.57e-26], 310, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 320 330
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 320 330 20 {(293, 999): ([2.9003790213463322150986000 +/- 4.06e-26], 320, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 330 340
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 330 340 20 {(293, 999): ([2.8556863916706352863548443 +/- 2.33e-26], 330, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 340 350
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 340 350 20 {(293, 999): ([3.5115034318889811499271335 +/- 4.25e-26], 340, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 350 360
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 350 360 20 {(293, 999): ([3.4517458151261221712642642 +/- 1.81e-26], 350, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 360 370
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 360 370 20 {(293, 999): ([3.4078391671265435285107855 +/- 4.28e-27], 360, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 370 380
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 370 380 20 {(293, 999): ([3.3775968267239417830235215 +/- 1.45e-26], 370, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 380 390
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 380 390 20 {(293, 999): ([3.3555172417234797377609323 +/- 3.24e-26], 380, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 390 400
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 390 400 20 {(293, 999): ([3.3386001713595444694277210 +/- 9.65e-27], 390, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 400 410
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 400 410 20 {(293, 999): ([3.3256912722672772129133673 +/- 2.89e-26], 400, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 410 420
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 410 420 20 {(293, 999): ([3.3171549644759792904357850 +/- 2.47e-26], 410, 1)}
+Exit code 0
+python big_d/check_grades_30000.py 420 430
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 420 430 20 {(293, 999): ([3.3173192952165851289037404 +/- 3.28e-26], 429, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 430 440
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 430 440 20 {(293, 999): ([3.3204511739938483981418979 +/- 4.11e-26], 439, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 440 450
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 440 450 20 {(293, 999): ([3.3241067527021220624843535 +/- 1.32e-26], 449, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 450 460
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 450 460 20 {(293, 999): ([3.3281947629065254138055080 +/- 2.23e-26], 459, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 460 470
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 460 470 20 {(293, 999): ([3.3326381054254159673436863 +/- 3.05e-26], 469, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 470 480
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 470 480 20 {(293, 999): ([3.3373851531685954334477147 +/- 7.44e-27], 479, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 480 490
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 480 490 20 {(293, 999): ([3.3423873606918189255947106 +/- 7.36e-27], 489, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 490 500
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 499 20 {(293, 999): ([3.3475855538195250247558262 +/- 3.96e-26], 499, -1)}
+End 490 500 20 {(293, 999): ([3.3475855538195250247558262 +/- 3.96e-26], 499, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 500 510
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 500 510 20 {(293, 999): ([3.3529498471320256884607802 +/- 3.78e-26], 509, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 510 520
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 510 520 20 {(293, 999): ([3.3584307329283758216241131 +/- 4.26e-26], 519, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 520 530
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 520 530 20 {(293, 999): ([3.3639992554621869943022964 +/- 4.56e-26], 529, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 530 540
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 530 540 20 {(293, 999): ([3.3696319562892665036169485 +/- 1.05e-26], 539, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 540 550
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 540 550 20 {(293, 999): ([3.3753082732925394717650470 +/- 4.42e-26], 549, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 550 560
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 550 560 20 {(293, 999): ([3.3810122908742805117416374 +/- 1.40e-26], 559, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 560 570
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 560 570 20 {(293, 999): ([3.3867264671833746999218794 +/- 1.60e-26], 569, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 570 580
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 570 580 20 {(293, 999): ([3.3924380237935739420974626 +/- 5.26e-27], 579, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 580 590
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 580 590 20 {(293, 999): ([3.3981357845833148726855045 +/- 2.10e-26], 589, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 590 600
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 590 600 20 {(293, 999): ([3.4038101714883202571147882 +/- 4.40e-26], 599, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 600 610
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 600 610 20 {(293, 999): ([3.4094540261551010421431427 +/- 2.68e-26], 609, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 610 620
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 610 620 20 {(293, 999): ([3.4150623840645278435773918 +/- 3.73e-26], 619, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 620 630
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 620 630 20 {(293, 999): ([3.4206381515510067793715790 +/- 4.69e-26], 629, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 630 640
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 630 640 20 {(293, 999): ([3.4261677258093470350958178 +/- 8.46e-27], 639, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 640 650
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 640 650 20 {(293, 999): ([3.4316421326644378006565925 +/- 6.27e-27], 649, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 650 660
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 650 660 20 {(293, 999): ([3.4370580185084304872050959 +/- 8.83e-27], 659, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 660 670
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 660 670 20 {(293, 999): ([3.4424126031434375459863784 +/- 4.10e-26], 669, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 670 680
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 670 680 20 {(293, 999): ([3.4477036012546313782781600 +/- 1.72e-26], 679, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 680 690
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 680 690 20 {(293, 999): ([3.4529291519932685436747564 +/- 1.25e-26], 689, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 690 700
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 690 700 20 {(293, 999): ([3.4580877909775094295092757 +/- 7.55e-27], 699, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 700 710
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 700 710 20 {(293, 999): ([3.4631783818609041871098684 +/- 3.43e-26], 709, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 710 720
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 710 720 20 {(293, 999): ([3.4682000831028571846243702 +/- 4.82e-26], 719, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 720 730
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 720 730 20 {(293, 999): ([3.4731523109060409124662567 +/- 7.77e-27], 729, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 730 740
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 730 740 20 {(293, 999): ([3.4780347030696492805104768 +/- 3.16e-27], 739, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 740 750
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 749 20 {(293, 999): ([3.4828470965550495259274288 +/- 2.38e-26], 749, -1)}
+End 740 750 20 {(293, 999): ([3.4828470965550495259274288 +/- 2.38e-26], 749, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 750 760
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 750 760 20 {(293, 999): ([3.4875895059581409517046688 +/- 1.64e-26], 759, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 760 770
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 760 770 20 {(293, 999): ([3.4922620962588638258622979 +/- 3.87e-26], 769, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 770 780
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 770 780 20 {(293, 999): ([3.4968651341655390580060232 +/- 3.10e-26], 779, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 780 790
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 780 790 20 {(293, 999): ([3.5013990288906937745335691 +/- 4.90e-26], 789, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 790 800
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 790 800 20 {(293, 999): ([3.5058642673887973465664348 +/- 2.31e-26], 799, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 800 810
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 800 810 20 {(293, 999): ([3.5102614292661895349622365 +/- 4.50e-26], 809, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 810 820
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 810 820 20 {(293, 999): ([3.5145911692019740781380485 +/- 2.02e-26], 819, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 820 830
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 820 830 20 {(293, 999): ([3.5188542024663177127400320 +/- 3.42e-26], 829, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 830 840
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 830 840 20 {(293, 999): ([3.5230513013624656613837089 +/- 6.82e-28], 839, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 840 850
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 840 850 20 {(293, 999): ([3.5271832768568665559176945 +/- 2.38e-26], 849, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 850 860
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 850 860 20 {(293, 999): ([3.5312509748367638742380696 +/- 3.57e-26], 859, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 860 870
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 860 870 20 {(293, 999): ([3.5352552781002303645376587 +/- 1.26e-26], 869, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 870 880
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 870 880 20 {(293, 999): ([3.5391971020963237233326457 +/- 4.34e-26], 879, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 880 890
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 880 890 20 {(293, 999): ([3.5430774536669209358916292 +/- 4.46e-26], 889, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 890 900
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 890 900 20 {(293, 999): ([3.5468972613144827997218481 +/- 2.53e-26], 899, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 900 910
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 900 910 20 {(293, 999): ([3.5506574633984420083466028 +/- 3.45e-27], 909, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 910 920
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 910 920 20 {(293, 999): ([3.5543589574724136120660525 +/- 2.11e-26], 919, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 920 930
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 920 930 20 {(293, 999): ([3.5580027138179609227084557 +/- 3.41e-26], 929, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 930 940
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 930 940 20 {(293, 999): ([3.5615897057538541151824012 +/- 1.64e-27], 939, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 940 950
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 940 950 20 {(293, 999): ([3.5651208995803757395948917 +/- 1.23e-26], 949, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 950 960
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 950 960 20 {(293, 999): ([3.5685972654278082499989133 +/- 3.46e-26], 959, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 960 970
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 960 970 20 {(293, 999): ([3.5720197679203384461890425 +/- 3.91e-26], 969, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 970 980
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 970 980 20 {(293, 999): ([3.5753894380876074661121371 +/- 2.32e-26], 979, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 980 990
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+End 980 990 20 {(293, 999): ([3.5787071904712022203171029 +/- 3.50e-26], 989, -1)}
+Exit code 0
+python big_d/check_grades_30000.py 990 1000
+SHA256 eaa6ead048e98f0000d32c3ccbbc24bc124383dc2513e8fc3a0554e6af29df7c
+Scalar tests passed.
+Through 999 20 {(293, 999): ([3.5819739230432988234994147 +/- 3.70e-26], 999, -1)}
+End 990 1000 20 {(293, 999): ([3.5819739230432988234994147 +/- 3.70e-26], 999, -1)}
+Exit code 0

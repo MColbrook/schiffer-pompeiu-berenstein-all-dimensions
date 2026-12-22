@@ -1,0 +1,9 @@
+3683911e9e001cf14b3a093015e568edbbc2e1c0932ca9abfc7048ff3ca47e0c check_balanced_agreement.py
+7b9a46a0290a00952235c2b0bb30e4aa522add39edcb18352e7428150cff4456 check_balanced_lattice.py
+77695e0fdf1afd37cbd8e7a028715384bef876c13dc36a76dd1685208283bfdd check_balanced_columns.py
+inclusive 43000 43999
+match 43563 0 -0x1.428d0524a2fa7p+0 0x1.7fd906fae1cbcp-94
+match 43601 0 -0x1.c6576e916e7b3p+0 0x1.521269e70cb0dp-93
+match 43739 0 0x1.b395858fcdbe0p+0 0x1.01753fee2faaep-92
+match 43748 0 0x1.c53f229a0cfd6p+0 -0x1.0ae7c3ecb6765p-92
+Passed

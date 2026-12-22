@@ -1,0 +1,8 @@
+python -B gap.py
+perturbation coefficient 28.92022741094341
+Rellich coefficient squared 24.67835445858162
+synthesis bound squared 2.701510018795088
+tail ratio squared at 450 0.0004048146352740192
+tail ratio squared at 500 0.002229725372014382
+tail ratio squared at 30000 2.877461889424807e-26
+all gap comparisons passed

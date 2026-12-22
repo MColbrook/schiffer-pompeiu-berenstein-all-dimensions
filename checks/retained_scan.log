@@ -1,0 +1,672 @@
+python big_d/check_retained_scan.py --workers 1 --start 60000 --stop 70000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [60000,70000), 10000 labels, 10014 detunings
+  initial <= 8169/10^6 at n=60180, total <= 9581/10^6 at n=66800
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 70000 --stop 80000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [70000,80000), 10000 labels, 10018 detunings
+  initial <= 7003/10^6 at n=74816, total <= 8107/10^6 at n=74816
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 80000 --stop 90000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [80000,90000), 10000 labels, 10021 detunings
+  initial <= 7889/10^6 at n=81130, total <= 8287/10^6 at n=81130
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 90000 --stop 100000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [90000,100000), 10000 labels, 10015 detunings
+  initial <= 6804/10^6 at n=96140, total <= 7047/10^6 at n=96140
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 100000 --stop 110000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [100000,110000), 10000 labels, 10016 detunings
+  initial <= 4010/10^6 at n=108231, total <= 4794/10^6 at n=107657
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 110000 --stop 120000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [110000,120000), 10000 labels, 10022 detunings
+  initial <= 6889/10^6 at n=111272, total <= 7345/10^6 at n=111272
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 120000 --stop 130000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [120000,130000), 10000 labels, 10015 detunings
+  initial <= 3859/10^6 at n=121358, total <= 4257/10^6 at n=123115
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 130000 --stop 140000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [130000,140000), 10000 labels, 10017 detunings
+  initial <= 3641/10^6 at n=135961, total <= 4320/10^6 at n=135961
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 140000 --stop 150000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [140000,150000), 10000 labels, 10021 detunings
+  initial <= 3753/10^6 at n=146227, total <= 4258/10^6 at n=146227
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 150000 --stop 160000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [150000,160000), 10000 labels, 10015 detunings
+  initial <= 3138/10^6 at n=159078, total <= 3590/10^6 at n=159078
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 160000 --stop 170000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [160000,170000), 10000 labels, 10017 detunings
+  initial <= 3687/10^6 at n=166207, total <= 3928/10^6 at n=166207
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 170000 --stop 180000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [170000,180000), 10000 labels, 10021 detunings
+  initial <= 3037/10^6 at n=171981, total <= 3092/10^6 at n=171981
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 180000 --stop 190000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [180000,190000), 10000 labels, 10015 detunings
+  initial <= 2966/10^6 at n=183649, total <= 3168/10^6 at n=183649
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 190000 --stop 200000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [190000,200000), 10000 labels, 10017 detunings
+  initial <= 2651/10^6 at n=195664, total <= 2768/10^6 at n=195664
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 200000 --stop 210000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [200000,210000), 10000 labels, 10021 detunings
+  initial <= 2662/10^6 at n=204925, total <= 2787/10^6 at n=200886
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 210000 --stop 220000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [210000,220000), 10000 labels, 10015 detunings
+  initial <= 2052/10^6 at n=211031, total <= 2408/10^6 at n=211031
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 220000 --stop 230000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [220000,230000), 10000 labels, 10017 detunings
+  initial <= 1821/10^6 at n=228194, total <= 2260/10^6 at n=222853
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 230000 --stop 240000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [230000,240000), 10000 labels, 10021 detunings
+  initial <= 2090/10^6 at n=230947, total <= 2256/10^6 at n=230947
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 240000 --stop 250000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [240000,250000), 10000 labels, 10015 detunings
+  initial <= 1923/10^6 at n=244547, total <= 2055/10^6 at n=244581
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 250000 --stop 260000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [250000,260000), 10000 labels, 10017 detunings
+  initial <= 1608/10^6 at n=256333, total <= 2010/10^6 at n=258516
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 260000 --stop 270000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [260000,270000), 10000 labels, 10021 detunings
+  initial <= 1858/10^6 at n=261891, total <= 1992/10^6 at n=266875
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 270000 --stop 280000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [270000,280000), 10000 labels, 10015 detunings
+  initial <= 1743/10^6 at n=277121, total <= 1944/10^6 at n=277121
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 280000 --stop 290000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [280000,290000), 10000 labels, 10017 detunings
+  initial <= 1906/10^6 at n=281588, total <= 1946/10^6 at n=281588
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 290000 --stop 300000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [290000,300000), 10000 labels, 10021 detunings
+  initial <= 1529/10^6 at n=290661, total <= 1861/10^6 at n=290661
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 300000 --stop 310000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [300000,310000), 10000 labels, 10015 detunings
+  initial <= 1492/10^6 at n=300818, total <= 1815/10^6 at n=304414
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 310000 --stop 320000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [310000,320000), 10000 labels, 10017 detunings
+  initial <= 1288/10^6 at n=315850, total <= 1590/10^6 at n=317128
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 320000 --stop 330000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [320000,330000), 10000 labels, 10020 detunings
+  initial <= 1544/10^6 at n=326244, total <= 1626/10^6 at n=326244
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 330000 --stop 340000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [330000,340000), 10000 labels, 10015 detunings
+  initial <= 1363/10^6 at n=331852, total <= 1418/10^6 at n=331852
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 340000 --stop 350000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [340000,350000), 10000 labels, 10017 detunings
+  initial <= 1308/10^6 at n=341906, total <= 1424/10^6 at n=342123
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 350000 --stop 360000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [350000,360000), 10000 labels, 10021 detunings
+  initial <= 1809/10^6 at n=351595, total <= 2014/10^6 at n=351595
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 360000 --stop 370000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [360000,370000), 10000 labels, 10015 detunings
+  initial <= 1386/10^6 at n=364746, total <= 1632/10^6 at n=361790
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 370000 --stop 380000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [370000,380000), 10000 labels, 10017 detunings
+  initial <= 1306/10^6 at n=377592, total <= 1412/10^6 at n=373061
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 380000 --stop 390000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [380000,390000), 10000 labels, 10021 detunings
+  initial <= 1341/10^6 at n=385248, total <= 1660/10^6 at n=385458
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 390000 --stop 400000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [390000,400000), 10000 labels, 10015 detunings
+  initial <= 1072/10^6 at n=393251, total <= 1259/10^6 at n=395289
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 400000 --stop 410000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [400000,410000), 10000 labels, 10018 detunings
+  initial <= 1123/10^6 at n=404587, total <= 1376/10^6 at n=409102
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 410000 --stop 420000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [410000,420000), 10000 labels, 10020 detunings
+  initial <= 1060/10^6 at n=413910, total <= 1191/10^6 at n=418142
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 420000 --stop 430000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [420000,430000), 10000 labels, 10015 detunings
+  initial <= 1057/10^6 at n=425260, total <= 1349/10^6 at n=428849
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 430000 --stop 440000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [430000,440000), 10000 labels, 10017 detunings
+  initial <= 1081/10^6 at n=432666, total <= 1404/10^6 at n=439375
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 440000 --stop 450000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [440000,450000), 10000 labels, 10022 detunings
+  initial <= 922/10^6 at n=440258, total <= 1189/10^6 at n=440258
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 450000 --stop 460000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [450000,460000), 10000 labels, 10014 detunings
+  initial <= 1103/10^6 at n=450434, total <= 1469/10^6 at n=450434
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 460000 --stop 470000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [460000,470000), 10000 labels, 10018 detunings
+  initial <= 1078/10^6 at n=465030, total <= 1184/10^6 at n=463585
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 470000 --stop 480000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [470000,480000), 10000 labels, 10020 detunings
+  initial <= 922/10^6 at n=471963, total <= 1360/10^6 at n=470427
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 480000 --stop 490000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [480000,490000), 10000 labels, 10015 detunings
+  initial <= 1043/10^6 at n=483723, total <= 1281/10^6 at n=487905
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 490000 --stop 500000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [490000,500000), 10000 labels, 10017 detunings
+  initial <= 1157/10^6 at n=496978, total <= 1234/10^6 at n=496978
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 500000 --stop 510000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [500000,510000), 10000 labels, 10022 detunings
+  initial <= 1006/10^6 at n=506458, total <= 1098/10^6 at n=506458
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 510000 --stop 520000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [510000,520000), 10000 labels, 10014 detunings
+  initial <= 995/10^6 at n=514017, total <= 1279/10^6 at n=514235
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 520000 --stop 530000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [520000,530000), 10000 labels, 10018 detunings
+  initial <= 1002/10^6 at n=526228, total <= 1257/10^6 at n=527830
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 530000 --stop 540000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [530000,540000), 10000 labels, 10021 detunings
+  initial <= 1035/10^6 at n=539593, total <= 1607/10^6 at n=538250
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 540000 --stop 550000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [540000,550000), 10000 labels, 10014 detunings
+  initial <= 967/10^6 at n=544139, total <= 1127/10^6 at n=544139
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 550000 --stop 560000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [550000,560000), 10000 labels, 10017 detunings
+  initial <= 900/10^6 at n=556994, total <= 1065/10^6 at n=557804
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 560000 --stop 570000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [560000,570000), 10000 labels, 10022 detunings
+  initial <= 1009/10^6 at n=563078, total <= 1102/10^6 at n=563078
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 570000 --stop 580000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [570000,580000), 10000 labels, 10014 detunings
+  initial <= 995/10^6 at n=578955, total <= 1207/10^6 at n=578955
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 580000 --stop 590000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [580000,590000), 10000 labels, 10018 detunings
+  initial <= 991/10^6 at n=580417, total <= 1209/10^6 at n=580417
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 590000 --stop 600000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [590000,600000), 10000 labels, 10021 detunings
+  initial <= 835/10^6 at n=597756, total <= 1052/10^6 at n=596211
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 600000 --stop 610000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [600000,610000), 10000 labels, 10014 detunings
+  initial <= 854/10^6 at n=604266, total <= 1005/10^6 at n=600232
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 610000 --stop 620000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [610000,620000), 10000 labels, 10017 detunings
+  initial <= 777/10^6 at n=614302, total <= 1018/10^6 at n=615628
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 620000 --stop 630000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [620000,630000), 10000 labels, 10022 detunings
+  initial <= 730/10^6 at n=627148, total <= 874/10^6 at n=624029
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 630000 --stop 640000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [630000,640000), 10000 labels, 10014 detunings
+  initial <= 909/10^6 at n=630101, total <= 985/10^6 at n=630101
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 640000 --stop 650000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [640000,650000), 10000 labels, 10018 detunings
+  initial <= 946/10^6 at n=642725, total <= 1081/10^6 at n=642725
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 650000 --stop 660000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [650000,660000), 10000 labels, 10021 detunings
+  initial <= 933/10^6 at n=650073, total <= 1020/10^6 at n=650073
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 660000 --stop 670000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [660000,670000), 10000 labels, 10015 detunings
+  initial <= 848/10^6 at n=663321, total <= 1093/10^6 at n=668184
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 670000 --stop 680000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [670000,680000), 10000 labels, 10016 detunings
+  initial <= 926/10^6 at n=679339, total <= 1042/10^6 at n=679339
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 680000 --stop 690000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [680000,690000), 10000 labels, 10022 detunings
+  initial <= 757/10^6 at n=684869, total <= 1101/10^6 at n=684869
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 690000 --stop 700000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [690000,700000), 10000 labels, 10014 detunings
+  initial <= 810/10^6 at n=693548, total <= 882/10^6 at n=693548
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 700000 --stop 710000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [700000,710000), 10000 labels, 10017 detunings
+  initial <= 699/10^6 at n=700733, total <= 968/10^6 at n=709425
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 710000 --stop 720000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [710000,720000), 10000 labels, 10021 detunings
+  initial <= 923/10^6 at n=711768, total <= 1045/10^6 at n=711768
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 720000 --stop 730000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [720000,730000), 10000 labels, 10015 detunings
+  initial <= 864/10^6 at n=726764, total <= 977/10^6 at n=721160
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 730000 --stop 740000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [730000,740000), 10000 labels, 10016 detunings
+  initial <= 753/10^6 at n=733332, total <= 976/10^6 at n=736275
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 740000 --stop 750000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [740000,750000), 10000 labels, 10022 detunings
+  initial <= 707/10^6 at n=744684, total <= 900/10^6 at n=741142
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 750000 --stop 760000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [750000,760000), 10000 labels, 10014 detunings
+  initial <= 756/10^6 at n=754499, total <= 980/10^6 at n=757225
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 760000 --stop 770000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [760000,770000), 10000 labels, 10017 detunings
+  initial <= 888/10^6 at n=767047, total <= 1010/10^6 at n=765562
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 770000 --stop 780000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [770000,780000), 10000 labels, 10022 detunings
+  initial <= 925/10^6 at n=774136, total <= 1398/10^6 at n=774136
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 780000 --stop 790000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [780000,790000), 10000 labels, 10015 detunings
+  initial <= 776/10^6 at n=787961, total <= 821/10^6 at n=787961
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 790000 --stop 800000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [790000,800000), 10000 labels, 10016 detunings
+  initial <= 675/10^6 at n=799099, total <= 829/10^6 at n=797306
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 800000 --stop 810000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [800000,810000), 10000 labels, 10022 detunings
+  initial <= 696/10^6 at n=805120, total <= 854/10^6 at n=809372
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 810000 --stop 820000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [810000,820000), 10000 labels, 10015 detunings
+  initial <= 938/10^6 at n=811670, total <= 1105/10^6 at n=811670
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 820000 --stop 830000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [820000,830000), 10000 labels, 10016 detunings
+  initial <= 914/10^6 at n=827542, total <= 983/10^6 at n=827542
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 830000 --stop 840000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [830000,840000), 10000 labels, 10022 detunings
+  initial <= 695/10^6 at n=832547, total <= 869/10^6 at n=836551
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 840000 --stop 850000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [840000,850000), 10000 labels, 10015 detunings
+  initial <= 774/10^6 at n=849548, total <= 1015/10^6 at n=842820
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 850000 --stop 860000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [850000,860000), 10000 labels, 10017 detunings
+  initial <= 651/10^6 at n=856353, total <= 900/10^6 at n=850502
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 860000 --stop 870000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [860000,870000), 10000 labels, 10021 detunings
+  initial <= 632/10^6 at n=866353, total <= 844/10^6 at n=864427
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 870000 --stop 880000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [870000,880000), 10000 labels, 10015 detunings
+  initial <= 859/10^6 at n=876035, total <= 930/10^6 at n=876035
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 880000 --stop 890000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [880000,890000), 10000 labels, 10016 detunings
+  initial <= 661/10^6 at n=889957, total <= 897/10^6 at n=887878
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 890000 --stop 900000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [890000,900000), 10000 labels, 10022 detunings
+  initial <= 724/10^6 at n=892657, total <= 918/10^6 at n=892657
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 900000 --stop 910000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [900000,910000), 10000 labels, 10015 detunings
+  initial <= 754/10^6 at n=905427, total <= 951/10^6 at n=905427
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 910000 --stop 920000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [910000,920000), 10000 labels, 10017 detunings
+  initial <= 592/10^6 at n=918487, total <= 739/10^6 at n=915105
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 920000 --stop 930000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [920000,930000), 10000 labels, 10021 detunings
+  initial <= 688/10^6 at n=928999, total <= 986/10^6 at n=928999
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 930000 --stop 940000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [930000,940000), 10000 labels, 10015 detunings
+  initial <= 642/10^6 at n=935400, total <= 835/10^6 at n=937149
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 940000 --stop 950000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [940000,950000), 10000 labels, 10017 detunings
+  initial <= 821/10^6 at n=944428, total <= 939/10^6 at n=944428
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 950000 --stop 960000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [950000,960000), 10000 labels, 10021 detunings
+  initial <= 654/10^6 at n=954488, total <= 825/10^6 at n=954788
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 960000 --stop 970000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [960000,970000), 10000 labels, 10015 detunings
+  initial <= 665/10^6 at n=969109, total <= 841/10^6 at n=968217
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 970000 --stop 980000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [970000,980000), 10000 labels, 10017 detunings
+  initial <= 653/10^6 at n=974470, total <= 822/10^6 at n=975972
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 980000 --stop 990000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [980000,990000), 10000 labels, 10021 detunings
+  initial <= 708/10^6 at n=982399, total <= 891/10^6 at n=983143
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 990000 --stop 1000000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [990000,1000000), 10000 labels, 10015 detunings
+  initial <= 615/10^6 at n=996566, total <= 768/10^6 at n=993990
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1000000 --stop 1010000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1000000,1010000), 10000 labels, 10017 detunings
+  initial <= 647/10^6 at n=1000375, total <= 923/10^6 at n=1004036
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1010000 --stop 1020000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1010000,1020000), 10000 labels, 10021 detunings
+  initial <= 675/10^6 at n=1016496, total <= 958/10^6 at n=1016496
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1020000 --stop 1030000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1020000,1030000), 10000 labels, 10015 detunings
+  initial <= 779/10^6 at n=1022085, total <= 950/10^6 at n=1029430
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1030000 --stop 1040000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1030000,1040000), 10000 labels, 10018 detunings
+  initial <= 666/10^6 at n=1034313, total <= 797/10^6 at n=1033670
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1040000 --stop 1050000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1040000,1050000), 10000 labels, 10020 detunings
+  initial <= 770/10^6 at n=1043813, total <= 895/10^6 at n=1043813
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1050000 --stop 1060000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1050000,1060000), 10000 labels, 10015 detunings
+  initial <= 753/10^6 at n=1054264, total <= 912/10^6 at n=1054264
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1060000 --stop 1070000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1060000,1070000), 10000 labels, 10017 detunings
+  initial <= 725/10^6 at n=1060054, total <= 927/10^6 at n=1063795
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1070000 --stop 1080000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1070000,1080000), 10000 labels, 10022 detunings
+  initial <= 668/10^6 at n=1074423, total <= 756/10^6 at n=1074423
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1080000 --stop 1090000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1080000,1090000), 10000 labels, 10014 detunings
+  initial <= 681/10^6 at n=1087601, total <= 940/10^6 at n=1086065
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1090000 --stop 1100000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1090000,1100000), 10000 labels, 10017 detunings
+  initial <= 747/10^6 at n=1092006, total <= 769/10^6 at n=1092006
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1100000 --stop 1110000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1100000,1110000), 10000 labels, 10020 detunings
+  initial <= 718/10^6 at n=1103759, total <= 919/10^6 at n=1103759
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1110000 --stop 1120000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1110000,1120000), 10000 labels, 10015 detunings
+  initial <= 588/10^6 at n=1110816, total <= 728/10^6 at n=1111407
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1120000 --stop 1130000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1120000,1130000), 10000 labels, 10017 detunings
+  initial <= 643/10^6 at n=1124180, total <= 774/10^6 at n=1124180
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1130000 --stop 1140000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1130000,1140000), 10000 labels, 10022 detunings
+  initial <= 583/10^6 at n=1136094, total <= 741/10^6 at n=1133189
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1140000 --stop 1150000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1140000,1150000), 10000 labels, 10014 detunings
+  initial <= 731/10^6 at n=1145204, total <= 815/10^6 at n=1145204
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1150000 --stop 1160000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1150000,1160000), 10000 labels, 10017 detunings
+  initial <= 597/10^6 at n=1150490, total <= 879/10^6 at n=1150490
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1160000 --stop 1170000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1160000,1170000), 10000 labels, 10021 detunings
+  initial <= 573/10^6 at n=1165186, total <= 814/10^6 at n=1165186
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1170000 --stop 1180000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1170000,1180000), 10000 labels, 10014 detunings
+  initial <= 722/10^6 at n=1171888, total <= 769/10^6 at n=1174208
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1180000 --stop 1190000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1180000,1190000), 10000 labels, 10017 detunings
+  initial <= 588/10^6 at n=1187316, total <= 696/10^6 at n=1185833
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1190000 --stop 1200000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1190000,1200000), 10000 labels, 10022 detunings
+  initial <= 605/10^6 at n=1195527, total <= 719/10^6 at n=1194531
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1200000 --stop 1210000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1200000,1210000), 10000 labels, 10014 detunings
+  initial <= 798/10^6 at n=1207199, total <= 981/10^6 at n=1207189
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1210000 --stop 1220000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1210000,1220000), 10000 labels, 10017 detunings
+  initial <= 646/10^6 at n=1212485, total <= 768/10^6 at n=1212485
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1220000 --stop 1230000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1220000,1230000), 10000 labels, 10022 detunings
+  initial <= 560/10^6 at n=1221648, total <= 701/10^6 at n=1220536
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1230000 --stop 1240000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1230000,1240000), 10000 labels, 10014 detunings
+  initial <= 556/10^6 at n=1230405, total <= 746/10^6 at n=1236951
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1240000 --stop 1250000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1240000,1250000), 10000 labels, 10017 detunings
+  initial <= 596/10^6 at n=1245401, total <= 773/10^6 at n=1245401
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1250000 --stop 1260000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1250000,1260000), 10000 labels, 10022 detunings
+  initial <= 561/10^6 at n=1258035, total <= 779/10^6 at n=1256488
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1260000 --stop 1270000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1260000,1270000), 10000 labels, 10014 detunings
+  initial <= 595/10^6 at n=1266820, total <= 764/10^6 at n=1264802
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1270000 --stop 1280000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1270000,1280000), 10000 labels, 10017 detunings
+  initial <= 595/10^6 at n=1272731, total <= 736/10^6 at n=1271107
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1280000 --stop 1290000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1280000,1290000), 10000 labels, 10022 detunings
+  initial <= 587/10^6 at n=1282476, total <= 813/10^6 at n=1280628
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1290000 --stop 1300000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1290000,1300000), 10000 labels, 10014 detunings
+  initial <= 548/10^6 at n=1297891, total <= 653/10^6 at n=1291701
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1300000 --stop 1310000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1300000,1310000), 10000 labels, 10017 detunings
+  initial <= 574/10^6 at n=1308244, total <= 676/10^6 at n=1302123
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1310000 --stop 1320000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1310000,1320000), 10000 labels, 10022 detunings
+  initial <= 607/10^6 at n=1313544, total <= 837/10^6 at n=1318941
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1320000 --stop 1330000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1320000,1330000), 10000 labels, 10014 detunings
+  initial <= 583/10^6 at n=1320911, total <= 752/10^6 at n=1321729
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1330000 --stop 1340000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1330000,1340000), 10000 labels, 10017 detunings
+  initial <= 517/10^6 at n=1339955, total <= 678/10^6 at n=1338432
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1340000 --stop 1350000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1340000,1350000), 10000 labels, 10022 detunings
+  initial <= 694/10^6 at n=1342531, total <= 783/10^6 at n=1342531
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1350000 --stop 1360000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1350000,1360000), 10000 labels, 10015 detunings
+  initial <= 581/10^6 at n=1359476, total <= 772/10^6 at n=1359476
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1360000 --stop 1370000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1360000,1370000), 10000 labels, 10016 detunings
+  initial <= 582/10^6 at n=1363555, total <= 844/10^6 at n=1363555
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1370000 --stop 1380000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1370000,1380000), 10000 labels, 10022 detunings
+  initial <= 574/10^6 at n=1375096, total <= 845/10^6 at n=1371699
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1380000 --stop 1390000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1380000,1390000), 10000 labels, 10014 detunings
+  initial <= 535/10^6 at n=1386743, total <= 799/10^6 at n=1382919
+All requested finite loss comparisons passed.
+python big_d/check_retained_scan.py --workers 1 --start 1390000 --stop 1400000
+SHA256 8d59c98ec31a5e3d895bee3161e6bf438927131d04298ba6d83480cb098f93b9
+n in [1390000,1400000), 10000 labels, 10017 detunings
+  initial <= 571/10^6 at n=1391448, total <= 748/10^6 at n=1399677
+All requested finite loss comparisons passed.
+Labels 1340000, detunings 1342361, max initial 8169 at 60180, max total 9581 at 66800
+Exit code 0

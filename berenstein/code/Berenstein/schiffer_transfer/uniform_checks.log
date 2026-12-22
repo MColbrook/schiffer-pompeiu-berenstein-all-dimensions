@@ -1,0 +1,18 @@
+Collar and Taylor bounds passed.
+Balanced field and trace bounds passed.
+Boundary inverse and nonlinear bounds passed.
+Streaming Jacobi and Gegenbauer coefficients agree with exact references.
+Exact product checks passed for both block geometries.
+Positive coefficients 2941
+Positive coefficients 15
+Positive coefficients 280
+Positive coefficients 65
+Positive coefficients 15
+Positive coefficients 280
+Positive coefficients 65
+504 exact Jacobi rows verified
+collar 0.0009545472312329675 Lipschitz 0.06653013968675532
+fourth-order remainder constants 19.072730301496883 76.29986763719222
+plane R, d, q [2304935.47905826469637 +/- 2.88e-15] [4.4054452524701e-11 +/- 4.79e-25] [1.3909930425437 +/- 1.20e-15]
+plane beta, error, signs [-0.0894680449732 +/- 3.13e-14] [2.232938e-17 +/- 1.98e-24] [3.160808e-16 +/- 4.99e-23] [-4.047452e-16 +/- 1.48e-23]
+Uniform checks and dimension 2 passed.

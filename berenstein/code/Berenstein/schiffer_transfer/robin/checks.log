@@ -1,0 +1,9 @@
+python -B checks.py
+V comparison 900 <= n < 1000: minimum ratio 1.123443185027962 at n = 918
+V comparison 500 4.343131053726495e-05
+V comparison 625 0.0006006975707232968
+V comparison 750 0.0005041947351476586
+V comparison 1000 0.00022047938753865174
+V comparison 1500 8.630258813486126e-05
+V comparison 3000 0.0001402283912914432
+finite Newton and fitted graph inputs passed

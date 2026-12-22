@@ -1,0 +1,6 @@
+# Source and certificate hashes refer to the bytes in this repository.
+* -text
+*.py diff=python
+*.npy binary
+*.npz binary
+*.pdf binary

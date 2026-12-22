@@ -1,0 +1,64 @@
+python -B verify_domains.py --part gaps
+
+Derivative 1000 2000 levels [868, 100, 32] min gap/tau 4.03031e-12 min reciprocal column/tau 8.46787e-11 additional 0
+Derivative 2000 3000 levels [942, 57, 1] min gap/tau 9.48746e-12 min reciprocal column/tau 2.54124e-10 additional 0
+Derivative 3000 4000 levels [970, 29, 0] min gap/tau 4.57428e-12 min reciprocal column/tau 2.0033e-10 additional 1
+Derivative 4000 5000 levels [965, 35, 0] min gap/tau 4.39401e-11 min reciprocal column/tau 1.41702e-09 additional 0
+Derivative 5000 6000 levels [944, 53, 3] min gap/tau 3.8345e-12 min reciprocal column/tau 2.09077e-10 additional 0
+Derivative 6000 7000 levels [982, 15, 1] min gap/tau 2.606e-11 min reciprocal column/tau 1.4581e-09 additional 2
+Derivative 7000 8000 levels [977, 22, 1] min gap/tau 4.69151e-12 min reciprocal column/tau 1.86687e-11 additional 0
+Derivative 8000 9000 levels [969, 31, 0] min gap/tau 6.17096e-12 min reciprocal column/tau 3.96529e-10 additional 0
+Derivative 9000 10000 levels [976, 23, 1] min gap/tau 4.99397e-12 min reciprocal column/tau 2.38145e-10 additional 0
+Derivative 10000 11000 levels [956, 41, 1] min gap/tau 6.24114e-12 min reciprocal column/tau 4.58798e-10 additional 2
+Derivative 11000 12000 levels [965, 32, 3] min gap/tau 5.47698e-12 min reciprocal column/tau 4.12086e-10 additional 0
+Derivative 12000 13000 levels [958, 35, 7] min gap/tau 5.60824e-12 min reciprocal column/tau 3.65467e-10 additional 0
+Derivative 13000 14000 levels [960, 31, 8] min gap/tau 6.03072e-12 min reciprocal column/tau 4.99277e-10 additional 1
+Derivative 14000 15000 levels [948, 42, 8] min gap/tau 4.43183e-12 min reciprocal column/tau 5.92054e-11 additional 2
+Derivative 15000 16000 levels [949, 47, 4] min gap/tau 3.54093e-12 min reciprocal column/tau 3.11501e-10 additional 0
+Derivative 16000 17000 levels [949, 42, 9] min gap/tau 4.92852e-12 min reciprocal column/tau 3.16195e-10 additional 0
+Derivative 17000 18000 levels [950, 42, 8] min gap/tau 4.00413e-12 min reciprocal column/tau 2.17894e-10 additional 0
+Derivative 18000 19000 levels [951, 37, 12] min gap/tau 3.75015e-12 min reciprocal column/tau 3.62079e-10 additional 0
+Derivative 19000 20000 levels [943, 45, 11] min gap/tau 3.66715e-12 min reciprocal column/tau 3.58987e-10 additional 1
+Derivative 20000 21000 levels [944, 45, 9] min gap/tau 3.86851e-12 min reciprocal column/tau 3.9527e-10 additional 2
+Derivative 21000 22000 levels [929, 50, 19] min gap/tau 4.22471e-12 min reciprocal column/tau 7.97731e-12 additional 2
+Derivative 22000 23000 levels [945, 38, 15] min gap/tau 5.23836e-12 min reciprocal column/tau 4.70734e-10 additional 2
+Derivative 23000 24000 levels [921, 59, 17] min gap/tau 3.8743e-12 min reciprocal column/tau 4.22796e-10 additional 3
+Derivative 24000 25000 levels [934, 47, 19] min gap/tau 3.85082e-12 min reciprocal column/tau 4.2282e-10 additional 0
+Derivative 25000 26000 levels [932, 49, 19] min gap/tau 3.50079e-12 min reciprocal column/tau 6.91484e-12 additional 0
+Derivative 26000 27000 levels [929, 47, 22] min gap/tau 3.70433e-12 min reciprocal column/tau 3.04094e-10 additional 2
+Derivative 27000 28000 levels [920, 51, 29] min gap/tau 3.83026e-12 min reciprocal column/tau 3.96017e-11 additional 0
+Derivative 28000 29000 levels [929, 48, 23] min gap/tau 4.3542e-12 min reciprocal column/tau 3.39837e-13 additional 0
+Derivative 29000 30000 levels [935, 38, 26] min gap/tau 3.53979e-12 min reciprocal column/tau 4.28753e-10 additional 1
+Derivative 30000 31000 levels [910, 54, 33] min gap/tau 3.99754e-12 min reciprocal column/tau 4.79873e-10 additional 3
+Derivative 31000 32000 levels [911, 49, 38] min gap/tau 4.32352e-12 min reciprocal column/tau 2.6817e-11 additional 2
+Derivative 32000 33000 levels [922, 50, 28] min gap/tau 3.5647e-12 min reciprocal column/tau 2.94275e-11 additional 0
+Derivative 33000 34000 levels [915, 50, 32] min gap/tau 3.93349e-12 min reciprocal column/tau 4.18953e-11 additional 3
+Derivative 34000 35000 levels [909, 48, 42] min gap/tau 5.47395e-12 min reciprocal column/tau 1.8851e-10 additional 1
+Derivative 35000 36000 levels [920, 48, 28] min gap/tau 3.81735e-12 min reciprocal column/tau 1.70732e-12 additional 4
+Derivative 36000 37000 levels [906, 54, 37] min gap/tau 4.24392e-12 min reciprocal column/tau 3.08579e-11 additional 3
+Derivative 37000 38000 levels [896, 56, 43] min gap/tau 3.56556e-12 min reciprocal column/tau 3.05475e-10 additional 5
+Derivative 38000 39000 levels [900, 54, 39] min gap/tau 4.32943e-12 min reciprocal column/tau 1.70963e-11 additional 7
+Derivative 39000 40000 levels [912, 40, 46] min gap/tau 4.2159e-12 min reciprocal column/tau 4.329e-12 additional 2
+Derivative 40000 41000 levels [909, 43, 47] min gap/tau 3.90825e-12 min reciprocal column/tau 3.13197e-11 additional 1
+Derivative 41000 42000 levels [908, 47, 41] min gap/tau 3.61566e-12 min reciprocal column/tau 4.80531e-11 additional 4
+Derivative 42000 43000 levels [921, 37, 37] min gap/tau 3.5109e-12 min reciprocal column/tau 2.05578e-13 additional 5
+Derivative 43000 44000 levels [893, 63, 38] min gap/tau 3.81767e-12 min reciprocal column/tau 1.66302e-11 additional 6
+Derivative 44000 45000 levels [887, 51, 58] min gap/tau 4.31136e-12 min reciprocal column/tau 6.12548e-11 additional 4
+Derivative 45000 46000 levels [884, 53, 58] min gap/tau 3.67113e-12 min reciprocal column/tau 1.95556e-11 additional 5
+Derivative 46000 47000 levels [891, 47, 58] min gap/tau 3.62281e-12 min reciprocal column/tau 7.5922e-12 additional 4
+Derivative 47000 48000 levels [882, 55, 55] min gap/tau 3.54554e-12 min reciprocal column/tau 8.69097e-12 additional 8
+Derivative 48000 49000 levels [883, 56, 59] min gap/tau 3.9309e-12 min reciprocal column/tau 1.33045e-11 additional 2
+Derivative 49000 50000 levels [893, 38, 65] min gap/tau 3.5893e-12 min reciprocal column/tau 1.99711e-11 additional 4
+Derivative 50000 51000 levels [879, 49, 69] min gap/tau 3.81094e-12 min reciprocal column/tau 3.16452e-11 additional 3
+Derivative 51000 52000 levels [888, 43, 65] min gap/tau 3.57971e-12 min reciprocal column/tau 5.80552e-12 additional 4
+Derivative 52000 53000 levels [904, 32, 62] min gap/tau 3.5653e-12 min reciprocal column/tau 1.48941e-11 additional 2
+Derivative 53000 54000 levels [884, 44, 69] min gap/tau 3.71172e-12 min reciprocal column/tau 3.32705e-11 additional 3
+Derivative 54000 55000 levels [879, 46, 69] min gap/tau 4.36881e-12 min reciprocal column/tau 1.62418e-11 additional 6
+Derivative 55000 56000 levels [871, 53, 71] min gap/tau 4.20121e-12 min reciprocal column/tau 1.43625e-12 additional 5
+Derivative 56000 57000 levels [882, 54, 61] min gap/tau 3.64594e-12 min reciprocal column/tau 1.74831e-11 additional 3
+Derivative 57000 58000 levels [877, 52, 63] min gap/tau 3.74446e-12 min reciprocal column/tau 3.4257e-11 additional 8
+Derivative 58000 59000 levels [880, 42, 74] min gap/tau 3.62616e-12 min reciprocal column/tau 1.81174e-11 additional 4
+Derivative 59000 60000 levels [872, 52, 71] min gap/tau 3.53879e-12 min reciprocal column/tau 8.02928e-12 additional 5
+
+Additional bounds in additional.csv
+All 59,000 derivatives verified.
